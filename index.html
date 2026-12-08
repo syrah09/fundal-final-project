@@ -13,40 +13,48 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="bg-[#f6f9ff] text-[#0d0b2b] antialiased">
-  <a href="#main" class="sr-only z-50 rounded-xl bg-white px-4 py-3 font-bold focus:not-sr-only focus:fixed focus:left-3 focus:top-3">Skip to content</a>
+<body class="bg-[var(--page)] text-[color:var(--ink)] antialiased">
+  <a href="#main" class="sr-only z-50 rounded-xl bg-[var(--card)] px-4 py-3 font-bold focus:not-sr-only focus:fixed focus:left-3 focus:top-3">Skip to content</a>
   <header class="mx-auto max-w-6xl px-4 pt-4 sm:px-8 sm:pt-6">
-    <div class="rounded-[1.65rem] border border-[#c6d6e9] bg-white px-3 py-2 sm:px-5">
+    <div class="rounded-[1.65rem] border border-[var(--line)] bg-[var(--card)] px-3 py-2 sm:px-5">
       <div class="flex items-center justify-between">
         <a href="#home" aria-label="Syrah, home" class="flex items-center gap-2 rounded-full py-1 pl-1 pr-3">
           <img src="images/cat.svg" alt="" width="38" height="38">
           <span class="display text-[2rem] italic leading-none">Syrah</span>
         </a>
         <nav aria-label="Portfolio sections" class="hidden items-center text-sm font-semibold lg:flex">
-        <a href="#home" class="rounded-full px-3 py-2 hover:bg-[#e5f2ff] hover:text-[#3632c8] focus-visible:bg-[#e5f2ff]">Home</a>
-        <a href="#workspace" class="rounded-full px-3 py-2 hover:bg-[#e5f2ff] hover:text-[#3632c8] focus-visible:bg-[#e5f2ff]">Workspace</a>
-        <a href="#video" class="rounded-full px-3 py-2 hover:bg-[#e5f2ff] hover:text-[#3632c8] focus-visible:bg-[#e5f2ff]">Video</a>
-        <a href="#about" class="rounded-full px-3 py-2 hover:bg-[#e5f2ff] hover:text-[#3632c8] focus-visible:bg-[#e5f2ff]">About</a>
-        <a href="#skills" class="rounded-full px-3 py-2 hover:bg-[#e5f2ff] hover:text-[#3632c8] focus-visible:bg-[#e5f2ff]">Skills</a>
-        <a href="#projects" class="rounded-full px-3 py-2 hover:bg-[#e5f2ff] hover:text-[#3632c8] focus-visible:bg-[#e5f2ff]">Projects</a>
-        <a href="#contact" class="rounded-full px-3 py-2 hover:bg-[#e5f2ff] hover:text-[#3632c8] focus-visible:bg-[#e5f2ff]">Contact</a>
-        <a href="#exhibit" class="rounded-full px-3 py-2 hover:bg-[#e5f2ff] hover:text-[#3632c8] focus-visible:bg-[#e5f2ff]">Exhibit</a>
+        <a href="#home" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]">Home</a>
+        <a href="#workspace" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]">Workspace</a>
+        <a href="#video" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]">Video</a>
+        <a href="#about" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]">About</a>
+        <a href="#skills" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]">Skills</a>
+        <a href="#projects" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]">Projects</a>
+        <a href="#contact" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]">Contact</a>
+        <a href="#exhibit" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]">Exhibit</a>
         </nav>
-        <details class="group lg:hidden">
-          <summary class="cursor-pointer list-none rounded-full border border-[#c6d6e9] px-4 py-2 text-sm font-bold marker:content-none hover:bg-[#e5f2ff]">
-            Menu <span aria-hidden="true" class="ml-1 inline-block group-open:rotate-180">⌄</span>
-          </summary>
-          <nav aria-label="Mobile portfolio sections" class="absolute inset-x-4 z-20 mt-3 grid grid-cols-2 gap-1 rounded-2xl border border-[#c6d6e9] bg-white p-3 text-sm font-semibold shadow-xl sm:inset-x-8">
-            <a href="#home" class="rounded-lg px-3 py-2.5 hover:bg-[#e5f2ff] focus-visible:bg-[#e5f2ff]">Home</a>
-            <a href="#workspace" class="rounded-lg px-3 py-2.5 hover:bg-[#e5f2ff] focus-visible:bg-[#e5f2ff]">Workspace</a>
-            <a href="#video" class="rounded-lg px-3 py-2.5 hover:bg-[#e5f2ff] focus-visible:bg-[#e5f2ff]">Video</a>
-            <a href="#about" class="rounded-lg px-3 py-2.5 hover:bg-[#e5f2ff] focus-visible:bg-[#e5f2ff]">About</a>
-            <a href="#skills" class="rounded-lg px-3 py-2.5 hover:bg-[#e5f2ff] focus-visible:bg-[#e5f2ff]">Skills</a>
-            <a href="#projects" class="rounded-lg px-3 py-2.5 hover:bg-[#e5f2ff] focus-visible:bg-[#e5f2ff]">Projects</a>
-            <a href="#contact" class="rounded-lg px-3 py-2.5 hover:bg-[#e5f2ff] focus-visible:bg-[#e5f2ff]">Contact</a>
-            <a href="#exhibit" class="rounded-lg px-3 py-2.5 hover:bg-[#e5f2ff] focus-visible:bg-[#e5f2ff]">Exhibit</a>
-          </nav>
-        </details>
+        <div class="ml-auto flex items-center gap-2 lg:ml-1">
+          <label for="theme" class="sr-only">Color theme</label>
+          <select id="theme" class="min-h-10 cursor-pointer rounded-full border border-[var(--line)] bg-[var(--card)] px-2.5 text-sm font-semibold text-[color:var(--ink)]">
+            <option value="system">System theme</option>
+            <option value="light">Light mode</option>
+            <option value="dark">Dark mode</option>
+          </select>
+          <details class="group lg:hidden">
+            <summary class="cursor-pointer list-none rounded-full border border-[var(--line)] px-4 py-2 text-sm font-bold marker:content-none hover:bg-[var(--wash)]">
+              Menu <span aria-hidden="true" class="ml-1 inline-block group-open:rotate-180">⌄</span>
+            </summary>
+            <nav aria-label="Mobile portfolio sections" class="absolute inset-x-4 z-20 mt-3 grid grid-cols-2 gap-1 rounded-2xl border border-[var(--line)] bg-[var(--card)] p-3 text-sm font-semibold shadow-xl sm:inset-x-8">
+              <a href="#home" class="rounded-lg px-3 py-2.5 hover:bg-[var(--wash)] focus-visible:bg-[var(--wash)]">Home</a>
+              <a href="#workspace" class="rounded-lg px-3 py-2.5 hover:bg-[var(--wash)] focus-visible:bg-[var(--wash)]">Workspace</a>
+              <a href="#video" class="rounded-lg px-3 py-2.5 hover:bg-[var(--wash)] focus-visible:bg-[var(--wash)]">Video</a>
+              <a href="#about" class="rounded-lg px-3 py-2.5 hover:bg-[var(--wash)] focus-visible:bg-[var(--wash)]">About</a>
+              <a href="#skills" class="rounded-lg px-3 py-2.5 hover:bg-[var(--wash)] focus-visible:bg-[var(--wash)]">Skills</a>
+              <a href="#projects" class="rounded-lg px-3 py-2.5 hover:bg-[var(--wash)] focus-visible:bg-[var(--wash)]">Projects</a>
+              <a href="#contact" class="rounded-lg px-3 py-2.5 hover:bg-[var(--wash)] focus-visible:bg-[var(--wash)]">Contact</a>
+              <a href="#exhibit" class="rounded-lg px-3 py-2.5 hover:bg-[var(--wash)] focus-visible:bg-[var(--wash)]">Exhibit</a>
+            </nav>
+          </details>
+        </div>
       </div>
     </div>
   </header>
@@ -54,14 +62,14 @@
   <main id="main" class="mx-auto max-w-6xl px-4 sm:px-8">
     <section id="home" aria-labelledby="hero-title" class="grid items-center gap-10 px-2 py-12 sm:px-5 sm:py-16 md:grid-cols-[1.1fr_.9fr] md:gap-4 lg:py-20">
       <div>
-        <p class="mb-4 text-sm font-semibold tracking-wide text-[#405471]">BS Information Technology <span aria-hidden="true">/</span> Filamer Christian University</p>
+        <p class="mb-4 text-sm font-semibold tracking-wide text-[color:var(--muted)]">BS Information Technology <span aria-hidden="true">/</span> Filamer Christian University</p>
         <h1 id="hero-title" class="display text-[clamp(4.8rem,9vw,8.6rem)] leading-[.87] tracking-[-.045em]">
-          Syrah C.<br><em class="font-normal text-[#3632c8]">Fundal.</em>
+          Syrah C.<br><em class="font-normal text-[color:var(--link)]">Fundal.</em>
         </h1>
         <p class="mt-6 max-w-md text-lg leading-relaxed sm:text-xl">They say curiosity killed the cat, but I’ve got nine lives for debugging.</p>
         <div class="mt-7 flex flex-wrap items-center gap-2 text-sm sm:gap-3 sm:text-base">
           <a href="#projects" class="rounded-full bg-[#3632c8] px-5 py-3 font-semibold text-white hover:bg-[#252187] motion-safe:transition-colors">View my projects <span aria-hidden="true">↓</span></a>
-          <a href="#workspace" class="rounded-full border border-[#b3c6df] bg-white px-5 py-3 font-semibold hover:border-[#3632c8] hover:text-[#3632c8]">Explore my desk</a>
+          <a href="#workspace" class="rounded-full border border-[var(--line)] bg-[var(--card)] px-5 py-3 font-semibold hover:border-[var(--link)] hover:text-[color:var(--link)]">Explore my desk</a>
         </div>
       </div>
       <div class="relative isolate mx-auto grid aspect-[1.18] w-full max-w-[25rem] place-items-center md:max-w-[26rem]">
@@ -73,13 +81,22 @@
       </div>
     </section>
 
-    <section id="workspace" aria-labelledby="workspace-title" class="on-ink overflow-hidden rounded-[1.8rem] bg-[#0d0b2b] text-white sm:rounded-[2.2rem]">
+    <div id="desk-preview" tabindex="-1">
+    <section id="workspace" tabindex="-1" aria-labelledby="workspace-title" class="on-ink overflow-hidden rounded-[1.8rem] bg-[#0d0b2b] text-white sm:rounded-[2.2rem]">
       <div class="flex flex-col gap-2 px-5 pb-2 pt-7 sm:px-10 sm:pt-10 md:flex-row md:items-end md:justify-between">
         <h2 id="workspace-title" class="display text-5xl leading-none sm:text-6xl">My workspace</h2>
-        <p class="max-w-[19rem] text-sm leading-6 text-[#cee9ff]">Choose a desk object or a link below. The sketch in the frame is mine.</p>
+        <a href="#workspace" class="open-room w-fit rounded-full border border-[#7495b8] px-4 py-2 text-sm font-semibold hover:bg-[#263557]">Open workspace <span aria-hidden="true">↗</span></a>
+        <a href="#desk-preview" class="close-room w-fit rounded-full bg-[#b3e0ff] px-4 py-2 text-sm font-bold text-[#101329] hover:bg-white"><span aria-hidden="true">←</span> Back to portfolio</a>
       </div>
       <div class="desk relative isolate">
         <img src="images/workspace.png" alt="My blue desk illustration with a monitor, wall frame, tower, keyboard, and lamp" width="1366" height="768" class="block h-auto w-full">
+        <a href="#workspace" tabindex="-1" aria-label="Open workspace" class="desk-background absolute inset-0"></a>
+        <a href="#hobbies" aria-label="See my cat photo and hobbies" class="wall-print cat-print">
+          <img src="images/hobby-cat.webp" alt="" width="459" height="668" class="h-full w-full object-cover">
+        </a>
+        <a href="#hobbies" aria-label="See my chess photo and hobbies" class="wall-print chess-print">
+          <img src="images/chess.webp" alt="" width="540" height="720" class="h-full w-full object-cover">
+        </a>
         <a href="#projects" aria-label="My projects, on the monitor" class="spot monitor text-center text-[#e6f5ff]">
           <span class="flex flex-col items-center">
             <span class="screen-label display leading-tight">My projects <svg aria-hidden="true" class="inline-block h-[.55em] w-[.55em] align-baseline" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></span>
@@ -102,44 +119,57 @@
           <a href="#video" class="rounded-xl border border-[#526283] px-1 py-2 text-center text-sm font-semibold hover:bg-[#283659]"><span class="hidden text-xs font-normal text-[#c6dcf8] lg:block">Lamp</span>Video</a>
       </nav>
     </section>
+    </div>
 
     <div class="mt-16 grid items-start gap-12 sm:mt-20 lg:grid-cols-[1.1fr_.9fr] lg:gap-14">
       <section id="video" aria-labelledby="video-title">
         <h2 id="video-title" class="display text-5xl leading-tight">Video introduction</h2>
-        <video controls playsinline preload="metadata" poster="images/readrush.webp" width="800" height="540"
-               aria-label="Syrah’s READRUSH video preview" aria-describedby="video-note"
+        <video controls playsinline preload="metadata" poster="images/intro-poster.webp" width="864" height="576"
+               aria-label="Syrah introduces herself and three projects" aria-describedby="video-note"
                class="mt-5 w-full rounded-2xl bg-[#0d0b2b]">
           <source src="videos/intro.mp4" type="video/mp4">
-          <a href="videos/intro.mp4">Download the video preview</a>.
+          <track kind="captions" src="videos/intro-en.vtt" srclang="en" label="English">
+          <a href="videos/intro.mp4">Download my introduction</a>.
         </video>
-        <p id="video-note" class="mt-3 text-sm leading-6 text-[#435273]">Silent preview of READRUSH. Steer through traffic and answer quizzes at checkpoints. [My spoken introduction is in progress.]</p>
+        <p id="video-note" class="mt-3 text-sm leading-6 text-[color:var(--muted)]">30 seconds · My introduction, with a look at READRUSH, CampusCare AI, and DAISY09.</p>
       </section>
 
       <section id="about" aria-labelledby="about-title">
         <h2 id="about-title" class="display text-5xl leading-tight">About me</h2>
         <p class="mt-5 leading-7">I’m a second-year IT student from Capiz, studying at Filamer Christian University. One of my first projects was a study timer my classmates and I built in Python. Saving each session gave me a reason to learn how a database works.</p>
-        <p class="mt-3 leading-7">I like starting with something I can picture someone using. For READRUSH, that was a student trying to get through a reviewer. Away from the screen, I draw and play chess.</p>
-        <figure class="mt-5 flex items-center gap-4">
-          <img src="images/chess.webp" alt="Wooden chess pieces mid-game on a green and cream board" width="540" height="720" loading="lazy" class="h-20 w-20 -rotate-3 rounded-lg border-4 border-white object-cover shadow-sm">
-          <figcaption class="display text-2xl italic text-[#3632c8]">My chessboard.</figcaption>
-        </figure>
+        <p class="mt-3 leading-7">I like starting with something I can picture someone using. For READRUSH, that was a student trying to get through a reviewer. I picked a cat theme because I love cats. Away from the screen, I also play chess and keep a sketchbook.</p>
+        <h3 id="hobbies" tabindex="-1" class="display mt-6 text-3xl">My hobbies</h3>
+        <div class="mt-3 grid grid-cols-3 gap-2 sm:gap-4">
+          <figure class="rounded-sm border border-[var(--line)] bg-[var(--card)] p-1.5 shadow-sm sm:p-2">
+            <img src="images/hobby-cat.webp" alt="A tabby-and-white cat resting its chin on a paw" width="459" height="668" loading="lazy" class="aspect-square w-full object-cover object-center">
+            <figcaption class="display py-1.5 text-center text-xl italic text-[color:var(--link)]">Cats</figcaption>
+          </figure>
+          <figure class="rounded-sm border border-[var(--line)] bg-[var(--card)] p-1.5 shadow-sm sm:p-2">
+            <img src="images/chess.webp" alt="Wooden pieces mid-game on my green and cream chessboard" width="540" height="720" loading="lazy" class="aspect-square w-full object-cover object-center">
+            <figcaption class="display py-1.5 text-center text-xl italic text-[color:var(--link)]">Chess</figcaption>
+          </figure>
+          <figure class="rounded-sm border border-[var(--line)] bg-[var(--card)] p-1.5 shadow-sm sm:p-2">
+            <img src="images/sketch.webp" alt="My ink sketch with dense hatching across a sketchbook page" width="472" height="840" loading="lazy" class="aspect-square w-full object-cover object-[55%_65%]">
+            <figcaption class="display py-1.5 text-center text-xl italic text-[color:var(--link)]">Sketching</figcaption>
+          </figure>
+        </div>
       </section>
     </div>
 
-    <section id="skills" aria-labelledby="skills-title" class="mt-14 rounded-3xl border border-[#c4daee] bg-[#eaf4ff] p-5 sm:mt-20 sm:p-8">
+    <section id="skills" aria-labelledby="skills-title" class="mt-14 rounded-3xl border border-[var(--line)] bg-[var(--wash)] p-5 sm:mt-20 sm:p-8">
       <h2 id="skills-title" class="display text-5xl leading-tight">Skills &amp; tools</h2>
       <dl class="mt-6 grid gap-5 sm:grid-cols-3 sm:gap-8">
-        <div class="border-t border-[#b6cde3] pt-4">
+        <div class="border-t border-[var(--line)] pt-4">
           <dt class="text-lg font-bold">Web development</dt>
-          <dd class="mt-2 max-w-xs leading-7 text-[#435273]">HTML · Tailwind CSS · JavaScript · Three.js</dd>
+          <dd class="mt-2 max-w-xs leading-7 text-[color:var(--muted)]">HTML · Tailwind CSS · JavaScript · Three.js</dd>
         </div>
-        <div class="border-t border-[#b6cde3] pt-4">
+        <div class="border-t border-[var(--line)] pt-4">
           <dt class="text-lg font-bold">Desktop & data</dt>
-          <dd class="mt-2 max-w-xs leading-7 text-[#435273]">Python · Tkinter · SQLite</dd>
+          <dd class="mt-2 max-w-xs leading-7 text-[color:var(--muted)]">Python · Tkinter · SQLite</dd>
         </div>
-        <div class="border-t border-[#b6cde3] pt-4">
+        <div class="border-t border-[var(--line)] pt-4">
           <dt class="text-lg font-bold">Design & delivery</dt>
-          <dd class="mt-2 max-w-xs leading-7 text-[#435273]">Figma · Git · GitHub · Vercel</dd>
+          <dd class="mt-2 max-w-xs leading-7 text-[color:var(--muted)]">Figma · Git · GitHub · Vercel</dd>
         </div>
       </dl>
     </section>
@@ -147,61 +177,61 @@
     <section id="projects" aria-labelledby="projects-title" data-dakpankaboi="ChatGPT" class="mt-16 sm:mt-20">
       <h2 id="projects-title" class="display text-5xl leading-tight sm:text-6xl">My projects</h2>
       <div class="mt-6 grid items-start gap-5 md:grid-cols-3 md:items-stretch">
-        <article class="group flex min-w-0 flex-col rounded-3xl border border-[#c3d4e8] bg-white p-3 motion-safe:transition motion-safe:hover:-translate-y-1 hover:shadow-lg focus-within:shadow-lg">
-          <div class="overflow-hidden rounded-2xl bg-[#e5effa]">
+        <article class="group flex min-w-0 flex-col rounded-3xl border border-[var(--line)] bg-[var(--card)] p-3 motion-safe:transition motion-safe:hover:-translate-y-1 hover:shadow-lg focus-within:shadow-lg">
+          <div class="overflow-hidden rounded-2xl bg-[var(--wash)]">
             <img src="images/readrush.webp" alt="A READRUSH player in the middle lane with traffic ahead" width="800" height="450" loading="lazy"
                  class="aspect-[16/10] w-full object-contain motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:scale-[1.025]">
           </div>
           <div class="flex flex-1 flex-col p-3 pt-5">
             <h3 class="display text-[2.1rem] leading-none">READRUSH</h3>
-            <p class="mt-4 text-[.98rem] leading-7 text-[#435273]">A study game where you dodge traffic and answer questions without leaving the run.</p>
-            <dl class="mt-5 space-y-1 border-t border-[#d6e1ee] pt-3 text-sm leading-6">
+            <p class="mt-4 text-[.98rem] leading-7 text-[color:var(--muted)]">A study game where you dodge traffic and answer questions without leaving the run.</p>
+            <dl class="mt-5 space-y-1 border-t border-[var(--line)] pt-3 text-sm leading-6">
               <div><dt class="inline font-bold">My role</dt><dd class="ml-2 inline">Game developer</dd></div>
               <div><dt class="inline font-bold">Tools</dt><dd class="ml-2 inline">JavaScript, Three.js</dd></div>
             </dl>
             <details class="mb-5 mt-4 text-sm leading-6">
-              <summary class="cursor-pointer rounded font-semibold text-[#3632c8]">Behind the project</summary>
-              <p class="mt-2 text-[#435273]">I started with a question: what if a reviewer had a chase scene? I adapted an open-source runner and kept the quiz on the road, so answering a question became part of playing.</p>
+              <summary class="cursor-pointer rounded font-semibold text-[color:var(--link)]">Behind the project</summary>
+              <p class="mt-2 text-[color:var(--muted)]">I started with a question: what if a reviewer had a chase scene? I adapted an open-source runner and kept the quiz on the road, so answering a question became part of playing.</p>
             </details>
-            <a href="https://readrush-game.vercel.app/" class="mt-auto w-fit rounded py-2 font-bold text-[#3632c8] underline decoration-[#acc4e3] underline-offset-4 hover:decoration-current">Play READRUSH <span aria-hidden="true">↗</span></a>
+            <a href="https://readrush-game.vercel.app/" class="mt-auto w-fit rounded py-2 font-bold text-[color:var(--link)] underline decoration-[var(--line)] underline-offset-4 hover:decoration-current">Play READRUSH <span aria-hidden="true">↗</span></a>
           </div>
         </article>
-        <article class="group flex min-w-0 flex-col rounded-3xl border border-[#c3d4e8] bg-white p-3 motion-safe:transition motion-safe:hover:-translate-y-1 hover:shadow-lg focus-within:shadow-lg">
-          <div class="overflow-hidden rounded-2xl bg-[#e5effa]">
+        <article class="group flex min-w-0 flex-col rounded-3xl border border-[var(--line)] bg-[var(--card)] p-3 motion-safe:transition motion-safe:hover:-translate-y-1 hover:shadow-lg focus-within:shadow-lg">
+          <div class="overflow-hidden rounded-2xl bg-[var(--wash)]">
             <img src="images/campuscare.webp" alt="CampusCare student Help Center with troubleshooting and support options" width="1152" height="736" loading="lazy"
                  class="aspect-[16/10] w-full object-contain motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:scale-[1.025]">
           </div>
           <div class="flex flex-1 flex-col p-3 pt-5">
             <h3 class="display text-[2.1rem] leading-none">CampusCare AI</h3>
-            <p class="mt-4 text-[.98rem] leading-7 text-[#435273]">A help center where students can troubleshoot a lab computer or follow a support ticket.</p>
-            <dl class="mt-5 space-y-1 border-t border-[#d6e1ee] pt-3 text-sm leading-6">
+            <p class="mt-4 text-[.98rem] leading-7 text-[color:var(--muted)]">A help center where students can troubleshoot a lab computer or follow a support ticket.</p>
+            <dl class="mt-5 space-y-1 border-t border-[var(--line)] pt-3 text-sm leading-6">
               <div><dt class="inline font-bold">My role</dt><dd class="ml-2 inline">Project manager, Team ISLES</dd></div>
               <div><dt class="inline font-bold">Tools</dt><dd class="ml-2 inline">Figma, React, Tailwind CSS</dd></div>
             </dl>
             <details class="mb-5 mt-4 text-sm leading-6">
-              <summary class="cursor-pointer rounded font-semibold text-[#3632c8]">Behind the project</summary>
-              <p class="mt-2 text-[#435273]">When a lab computer breaks during class, who gets the ticket? I mapped how a student’s report reaches a technician and worked with my team to decide which incidents come first.</p>
+              <summary class="cursor-pointer rounded font-semibold text-[color:var(--link)]">Behind the project</summary>
+              <p class="mt-2 text-[color:var(--muted)]">When a lab computer breaks during class, who gets the ticket? I mapped how a student’s report reaches a technician and worked with my team to decide which incidents come first.</p>
             </details>
-            <a href="https://github.com/syrah09/CampusCare" class="mt-auto w-fit rounded py-2 font-bold text-[#3632c8] underline decoration-[#acc4e3] underline-offset-4 hover:decoration-current">Explore CampusCare <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/syrah09/CampusCare" class="mt-auto w-fit rounded py-2 font-bold text-[color:var(--link)] underline decoration-[var(--line)] underline-offset-4 hover:decoration-current">Explore CampusCare <span aria-hidden="true">↗</span></a>
           </div>
         </article>
-        <article class="group flex min-w-0 flex-col rounded-3xl border border-[#c3d4e8] bg-white p-3 motion-safe:transition motion-safe:hover:-translate-y-1 hover:shadow-lg focus-within:shadow-lg">
-          <div class="overflow-hidden rounded-2xl bg-[#e5effa]">
+        <article class="group flex min-w-0 flex-col rounded-3xl border border-[var(--line)] bg-[var(--card)] p-3 motion-safe:transition motion-safe:hover:-translate-y-1 hover:shadow-lg focus-within:shadow-lg">
+          <div class="overflow-hidden rounded-2xl bg-[var(--wash)]">
             <img src="images/daisy09.webp" alt="A capybara made of blue characters in the DAISY09 animation" width="1024" height="562" loading="lazy"
                  class="aspect-[16/10] w-full object-contain motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:scale-[1.025]">
           </div>
           <div class="flex flex-1 flex-col p-3 pt-5">
             <h3 class="display text-[2.1rem] leading-none">DAISY09</h3>
-            <p class="mt-4 text-[.98rem] leading-7 text-[#435273]">A rotating capybara made from text characters, drawn directly in my Mac terminal.</p>
-            <dl class="mt-5 space-y-1 border-t border-[#d6e1ee] pt-3 text-sm leading-6">
+            <p class="mt-4 text-[.98rem] leading-7 text-[color:var(--muted)]">A rotating capybara made from text characters, drawn directly in my Mac terminal.</p>
+            <dl class="mt-5 space-y-1 border-t border-[var(--line)] pt-3 text-sm leading-6">
               <div><dt class="inline font-bold">My role</dt><dd class="ml-2 inline">Python developer</dd></div>
               <div><dt class="inline font-bold">Tools</dt><dd class="ml-2 inline">Python, ANSI escape sequences</dd></div>
             </dl>
             <details class="mb-5 mt-4 text-sm leading-6">
-              <summary class="cursor-pointer rounded font-semibold text-[#3632c8]">Behind the project</summary>
-              <p class="mt-2 text-[#435273]">I wanted a familiar face when I opened my terminal. Chinese characters take up two columns, so I had to size the grid around them to keep the capybara in shape as it turned.</p>
+              <summary class="cursor-pointer rounded font-semibold text-[color:var(--link)]">Behind the project</summary>
+              <p class="mt-2 text-[color:var(--muted)]">I wanted a familiar face when I opened my terminal. Chinese characters take up two columns, so I had to size the grid around them to keep the capybara in shape as it turned.</p>
             </details>
-            <a href="https://github.com/syrah09/syrah09/tree/main/terminal" class="mt-auto w-fit rounded py-2 font-bold text-[#3632c8] underline decoration-[#acc4e3] underline-offset-4 hover:decoration-current">View animation source <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/syrah09/syrah09/tree/main/terminal" class="mt-auto w-fit rounded py-2 font-bold text-[color:var(--link)] underline decoration-[var(--line)] underline-offset-4 hover:decoration-current">View animation source <span aria-hidden="true">↗</span></a>
           </div>
         </article>
       </div>
@@ -213,43 +243,43 @@
         <p class="mt-3 leading-7 text-[#d5ebff]">Have a question about one of my projects? I’d love to hear it.</p>
       </div>
       <div class="flex flex-wrap gap-3">
-        <a href="https://www.linkedin.com/in/syrah-fundal-848396309/" class="rounded-full bg-[#b3e0ff] px-5 py-3 font-bold text-[#0d0b2b] hover:bg-white">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a href="https://www.linkedin.com/in/syrah-fundal-848396309/" class="rounded-full bg-[#b3e0ff] px-5 py-3 font-bold text-[#101329] hover:bg-white">LinkedIn <span aria-hidden="true">↗</span></a>
         <a href="https://github.com/syrah09" class="rounded-full border border-[#7495b8] px-5 py-3 font-bold hover:bg-[#263557]">GitHub <span aria-hidden="true">↗</span></a>
       </div>
     </section>
 
     <section id="exhibit" aria-labelledby="exhibit-title" class="my-16 sm:my-20">
-      <p class="mb-3 text-sm font-semibold text-[#435273]"><time datetime="2026-12-07">December 7, 2026</time> · FCU IT Laboratory</p>
+      <p class="mb-3 text-sm font-semibold text-[color:var(--muted)]"><time datetime="2026-12-07">December 7, 2026</time> · FCU IT Laboratory</p>
       <h2 id="exhibit-title" class="display text-5xl leading-tight sm:text-6xl">Exhibit visit</h2>
       <div class="mt-6 grid items-start gap-4 sm:grid-cols-3">
-        <figure class="rounded-2xl border border-[#c6d6e9] bg-white p-2.5 shadow-sm">
+        <figure class="rounded-2xl border border-[var(--line)] bg-[var(--card)] p-2.5 shadow-sm">
           <img src="images/exhibit-hand-controls.webp" alt="A smiling visitor reaches toward the game screen while a demonstrator looks on" loading="lazy" width="1200" height="900"
                class="aspect-[4/3] w-full rounded-xl object-cover">
-          <figcaption class="px-2 pb-2 pt-3 text-sm leading-6 text-[#384765]">Trying the hand controls at the exhibit.</figcaption>
+          <figcaption class="px-2 pb-2 pt-3 text-sm leading-6 text-[color:var(--muted)]">Trying the hand controls at the exhibit.</figcaption>
         </figure>
-        <figure class="rounded-2xl border border-[#c6d6e9] bg-white p-2.5 shadow-sm">
+        <figure class="rounded-2xl border border-[var(--line)] bg-[var(--card)] p-2.5 shadow-sm">
           <img src="images/exhibit-eababs.webp" alt="A demonstrator holds an open hand near a laptop displaying two anime characters and a camera feed" loading="lazy" width="1200" height="900"
                class="aspect-[4/3] w-full rounded-xl object-cover">
-          <figcaption class="px-2 pb-2 pt-3 text-sm leading-6 text-[#384765]">Team EABABS’s game in action, with the camera feed beside the anime fighters.</figcaption>
+          <figcaption class="px-2 pb-2 pt-3 text-sm leading-6 text-[color:var(--muted)]">Team EABABS’s game in action, with the camera feed beside the anime fighters.</figcaption>
         </figure>
-        <figure class="rounded-2xl border border-[#c6d6e9] bg-white p-2.5 shadow-sm">
+        <figure class="rounded-2xl border border-[var(--line)] bg-[var(--card)] p-2.5 shadow-sm">
           <img src="images/exhibit-barkada.webp" alt="The game setup screen displays Commander and Mechanic roles beside a stack of player cards" loading="lazy" width="1000" height="750"
                class="aspect-[4/3] w-full rounded-xl object-cover">
-          <figcaption class="px-2 pb-2 pt-3 text-sm leading-6 text-[#384765]">Choosing between Commander and Mechanic in Assemble Your Barkada.</figcaption>
+          <figcaption class="px-2 pb-2 pt-3 text-sm leading-6 text-[color:var(--muted)]">Choosing between Commander and Mechanic in Assemble Your Barkada.</figcaption>
         </figure>
       </div>
       <div class="mt-8 max-w-3xl border-l-[3px] border-[#6cb4e8] pl-5">
         <h3 class="display text-3xl">My exhibit story</h3>
-        <p class="mt-3 leading-7 text-[#384765]">When we visited Team EABABS, they showed us a game that used Python and OpenCV to track our hand gestures. I liked being able to play just by moving my hand. The instructions were easy to follow, the graphics looked sharp, and the anime references made me feel nostalgic. I’d heard people say C++ or JavaScript was better for making games, so seeing this one run so smoothly in Python surprised me.</p>
-        <p class="mt-3 leading-7 text-[#384765]">I got so caught up in Team BANFANBENG’s game that I forgot to take a photo. As I remember it, you played with a partner, and the game scanned your faces so you could appear on screen as the players. Once the Pokémon were ready, the two players faced off until one won. Even with all that going on, I always knew what to do next.</p>
+        <p class="mt-3 leading-7 text-[color:var(--muted)]">When we visited Team EABABS, they showed us a game that used Python and OpenCV to track our hand gestures. I liked being able to play just by moving my hand. The instructions were easy to follow, the graphics looked sharp, and the anime references made me feel nostalgic. I’d heard people say C++ or JavaScript was better for making games, so seeing this one run so smoothly in Python surprised me.</p>
+        <p class="mt-3 leading-7 text-[color:var(--muted)]">I got so caught up in Team BANFANBENG’s game that I forgot to take a photo. As I remember it, you played with a partner, and the game scanned your faces so you could appear on screen as the players. Once the Pokémon were ready, the two players faced off until one won. Even with all that going on, I always knew what to do next.</p>
       </div>
     </section>
   </main>
   <footer class="mx-auto max-w-6xl px-4 sm:px-8">
     <div class="stitch" aria-hidden="true"></div>
-    <div class="flex flex-wrap items-center justify-between gap-3 py-6 text-sm text-[#435273]">
+    <div class="flex flex-wrap items-center justify-between gap-3 py-6 text-sm text-[color:var(--muted)]">
       <p>Syrah C. Fundal · ITE 1</p>
-      <a href="#home" class="rounded py-2 font-semibold text-[#3632c8] hover:underline">Back to top <span aria-hidden="true">↑</span></a>
+      <a href="#home" class="rounded py-2 font-semibold text-[color:var(--link)] hover:underline">Back to top <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
 </body>

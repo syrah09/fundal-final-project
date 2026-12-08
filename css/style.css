@@ -81,3 +81,60 @@ body { font-family: "DM Sans", system-ui, sans-serif; }
   .spot { transition: none; }
   .spot:is(:hover, :focus-visible) { transform: none; }
 }
+
+/* Native color preferences select a palette without a script. */
+:root {
+  color-scheme: light dark;
+  --page: light-dark(#f6f9ff, #0d1123);
+  --card: light-dark(#ffffff, #1a2238);
+  --wash: light-dark(#eaf4ff, #222e48);
+  --ink: light-dark(#0d0b2b, #f1f5ff);
+  --muted: light-dark(#435273, #c2cfe5);
+  --line: light-dark(#bccfe3, #526783);
+  --link: light-dark(#3632c8, #a7c8ff);
+}
+:root:has(#theme option[value="light"]:checked) { color-scheme: light; }
+:root:has(#theme option[value="dark"]:checked) { color-scheme: dark; }
+:focus-visible { outline-color: var(--link); }
+.portrait-board {
+  background-color: light-dark(#e4f1ff, #242f4d);
+  background-image: radial-gradient(light-dark(#a7c6e2, #506382) 1px, transparent 1px);
+}
+
+/* These two small photo mats occupy the blank wall above the lamp. */
+.wall-print {
+  position: absolute;
+  top: 23%;
+  width: 7.8%;
+  aspect-ratio: 1 / 1.12;
+  padding: .42%;
+  background: #cce6ff;
+  border: max(1px, .19cqw) solid #283f64;
+  box-shadow: .2cqw .35cqw .5cqw #0d0b2b88;
+}
+.cat-print { left: 23%; transform: rotate(-3deg); }
+.chess-print { left: 33%; top: 21%; transform: rotate(2deg); }
+.wall-print:is(:hover, :focus-visible) { outline: 2px solid #b3e0ff; outline-offset: 2px; }
+
+/* A fragment selects a full-viewport version of the same desk on the same page. */
+.close-room { display: none; }
+body:has(#workspace:target) { background: #0d0b2b; }
+body:has(#workspace:target) > :is(header, footer, a),
+main:has(#workspace:target) > :not(#desk-preview) { display: none; }
+main:has(#workspace:target) { max-width: none; padding: 0; }
+#workspace:target {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: space-between;
+  min-height: 100vh;
+  min-height: 100dvh;
+  border-radius: 0;
+}
+#workspace:target .desk {
+  width: min(100%, max(22rem, calc((100dvh - 11rem) * 1.7786)));
+  align-self: center;
+}
+#workspace:target .close-room { display: inline-flex; align-items: center; gap: .4em; }
+#workspace:target :is(.open-room, .desk-background) { display: none; }
+#workspace:target > nav { width: min(100%, 68rem); margin-inline: auto; }
