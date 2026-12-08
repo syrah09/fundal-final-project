@@ -1,0 +1,83 @@
+/* Two font families tie the handwritten page to its plain-language labels. */
+body { font-family: "DM Sans", system-ui, sans-serif; }
+.display { font-family: "Instrument Serif", Georgia, serif; }
+
+:focus-visible {
+  outline: 3px solid #3632c8;
+  outline-offset: 4px;
+}
+.on-ink :focus-visible { outline-color: #b3e0ff; }
+
+/* The background and paper tape sit behind the unretouched portrait. */
+.portrait-board {
+  background-color: #e4f1ff;
+  background-image: radial-gradient(#a7c6e2 1px, transparent 1px);
+  background-size: 13px 13px;
+  border-radius: 44% 48% 40% 42% / 46% 44% 42% 43%;
+}
+.paper-print {
+  transform: rotate(4deg);
+  box-shadow: 4px 10px 19px -8px rgb(13 11 43 / .28);
+}
+.paper-print::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  width: 32%;
+  height: 8%;
+  top: -4%;
+  left: 34%;
+  background: rgb(179 224 255 / .88);
+  border-inline: 2px dashed #7ebbe5;
+  transform: rotate(-7deg);
+}
+.stitch {
+  background-image: repeating-linear-gradient(90deg, #9db8d6 0 4px, transparent 4px 10px);
+  height: 1px;
+}
+
+/* Geometry is relative to the uncropped, original 1366 × 768 illustration. */
+.desk { container-type: inline-size; }
+.spot {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  border-radius: .35rem;
+  text-decoration: none;
+  transition: box-shadow .18s ease, transform .18s ease, background-color .18s ease;
+}
+.spot:is(:hover, :focus-visible) {
+  z-index: 2;
+  outline: 2px solid #b3e0ff;
+  outline-offset: 1px;
+  box-shadow: 0 0 0 4px rgb(108 180 232 / .3), 0 0 18px #6cb4e8;
+  background-color: rgb(179 224 255 / .12);
+  transform: translateY(-2px);
+}
+.monitor { left: 36.86%; top: 40.36%; width: 25.04%; height: 21.23%; }
+.frame { left: 66.94%; top: 25.91%; width: 15.99%; height: 14.69%; }
+.tower { left: 65.65%; top: 48.5%; width: 17.2%; height: 37.7%; }
+.keyboard { left: 40.72%; top: 74.8%; width: 18.5%; height: 8.15%; }
+.lamp { left: 23.3%; top: 40.8%; width: 12.5%; height: 34.4%; }
+
+.frame img { object-position: 54% 62%; }
+.screen-label { font-size: clamp(.65rem, 3.2cqw, 2.15rem); }
+.screen-names { font-size: clamp(.63rem, 1.26cqw, .92rem); }
+.spot-tip {
+  position: absolute;
+  bottom: 95%;
+  padding: .2rem .55rem;
+  color: #0d0b2b;
+  background: #e7f5ff;
+  border-radius: .4rem;
+  font-size: clamp(.66rem, 1.6cqw, .92rem);
+  font-weight: 700;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+}
+.spot:is(:hover, :focus-visible) .spot-tip { opacity: 1; }
+@media (prefers-reduced-motion: reduce) {
+  .spot { transition: none; }
+  .spot:is(:hover, :focus-visible) { transform: none; }
+}
