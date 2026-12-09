@@ -148,15 +148,15 @@
         <h3 id="hobbies" tabindex="-1" class="display mt-6 text-3xl">My hobbies</h3>
         <div class="mt-3 grid grid-cols-3 gap-2 sm:gap-4">
           <figure class="rounded-sm border border-[var(--line)] bg-[var(--card)] p-1.5 shadow-sm sm:p-2">
-            <img src="images/hobby-cat.webp" alt="A tabby-and-white cat resting its chin on a paw" width="459" height="668" loading="lazy" class="aspect-square w-full object-cover object-center">
+            <a class="hobby-open" href="#photo-cat" aria-label="Open Cat photo full size"><img src="images/hobby-cat.webp" alt="A tabby-and-white cat resting its chin on a paw" width="459" height="668" loading="lazy" class="aspect-square w-full object-cover object-center"></a>
             <figcaption class="display py-1.5 text-center text-xl italic text-[color:var(--link)]">Cat Lover</figcaption>
           </figure>
           <figure class="rounded-sm border border-[var(--line)] bg-[var(--card)] p-1.5 shadow-sm sm:p-2">
-            <img src="images/chess.webp" alt="Wooden pieces mid-game on my green and cream chessboard" width="540" height="720" loading="lazy" class="aspect-square w-full object-cover object-center">
+            <a class="hobby-open" href="#photo-chess" aria-label="Open Chess photo full size"><img src="images/chess.webp" alt="Wooden pieces mid-game on my green and cream chessboard" width="540" height="720" loading="lazy" class="aspect-square w-full object-cover object-center"></a>
             <figcaption class="display py-1.5 text-center text-xl italic text-[color:var(--link)]">Chess</figcaption>
           </figure>
           <figure class="rounded-sm border border-[var(--line)] bg-[var(--card)] p-1.5 shadow-sm sm:p-2">
-            <img src="images/sketch.webp" alt="My ink sketch with dense hatching across a sketchbook page" width="472" height="840" loading="lazy" class="aspect-square w-full object-cover object-[55%_65%]">
+            <a class="hobby-open" href="#photo-sketch" aria-label="Open Sketch photo full size"><img src="images/sketch.webp" alt="My ink sketch with dense hatching across a sketchbook page" width="472" height="840" loading="lazy" class="aspect-square w-full object-cover object-[55%_65%]"></a>
             <figcaption class="display py-1.5 text-center text-xl italic text-[color:var(--link)]">Sketching</figcaption>
           </figure>
         </div>
@@ -290,5 +290,8 @@
       <a href="#home" class="rounded py-2 font-semibold text-[color:var(--link)] hover:underline">Back to top <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
+  <div id="photo-cat" class="photo-viewer" role="region" aria-label="Cat photo full size"><a class="photo-backdrop" href="#hobbies" aria-label="Close photo"></a><figure><a class="photo-close" href="#hobbies" aria-label="Close photo">×</a><img src="images/hobby-cat.webp" alt="Cat photo"></figure></div>
+  <div id="photo-chess" class="photo-viewer" role="region" aria-label="Chess photo full size"><a class="photo-backdrop" href="#hobbies" aria-label="Close photo"></a><figure><a class="photo-close" href="#hobbies" aria-label="Close photo">×</a><img src="images/chess.webp" alt="Chess photo"></figure></div>
+  <div id="photo-sketch" class="photo-viewer" role="region" aria-label="Sketch photo full size"><a class="photo-backdrop" href="#hobbies" aria-label="Close photo"></a><figure><a class="photo-close" href="#hobbies" aria-label="Close photo">×</a><img src="images/sketch.webp" alt="Sketch photo"></figure></div>
 </body>
 </html>

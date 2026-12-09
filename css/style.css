@@ -181,3 +181,18 @@ main:has(#workspace:target) { max-width: none; padding: 0; }
 #workspace:target :is(.open-room, .desk-background) { display: none; }
 #workspace:target > nav { width: min(100%, 68rem); margin-inline: auto; }
 
+
+/* Visible feedback for navigation and hobby photographs. */
+nav a, .hobby-open, .screen-label, summary { transition: color .18s ease, background-color .18s ease, box-shadow .18s ease, transform .18s ease; }
+nav a:hover, nav a:focus-visible { box-shadow: 0 3px 0 #6cb4e8; transform: translateY(-2px); }
+.spot:is(:hover,:focus-visible) .screen-label { color: #fff; text-shadow: 0 0 12px #b3e0ff; transform: scale(1.07); }
+.hobby-open { display:block; cursor:zoom-in; overflow:hidden; }
+.hobby-open img { transition: transform .2s ease; }
+.hobby-open:is(:hover,:focus-visible) img { transform:scale(1.06); }
+.photo-viewer { position:fixed; inset:0; z-index:100; display:none; place-items:center; padding:1rem; }
+.photo-viewer:target { display:grid; }
+.photo-backdrop { position:absolute; inset:0; background:rgb(5 10 25 / .9); }
+.photo-viewer figure { position:relative; margin:0; max-width:min(94vw,75rem); max-height:92vh; }
+.photo-viewer img { display:block; width:auto; max-width:100%; max-height:88vh; object-fit:contain; border-radius:.5rem; }
+.photo-close { position:absolute; top:.5rem; right:.5rem; display:grid; place-items:center; width:2.75rem; height:2.75rem; border-radius:50%; background:#fff; color:#101329; font:2rem/1 sans-serif; text-decoration:none; }
+@media (prefers-reduced-motion: reduce) { nav a, .hobby-open img, .screen-label, summary { transition:none; } }
