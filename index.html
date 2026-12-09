@@ -12,6 +12,18 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="css/style.css">
+<style>
+.paw-trail { width: 80px; background: none; opacity: 1; overflow: visible; }
+.trail-paw { position: absolute; width: 19px; height: 19px; opacity: .28; background: url("images/paw.svg") center / contain no-repeat; transform: translate(-50%, -50%) rotate(-15deg); }
+.trail-cat { position: absolute; width: 48px; height: 48px; transform: translate(-50%, -50%); filter: drop-shadow(0 3px 3px #15244844); }
+.trail-cat .leg { transform-box: fill-box; transform-origin: top center; }
+.trail-cat.walking .leg { animation: paw-step .24s ease-in-out infinite alternate; }
+.trail-cat.walking .leg.second { animation-direction: alternate-reverse; }
+@keyframes paw-step { from { transform: rotate(-20deg); } to { transform: rotate(20deg); } }
+@media(max-width:767px) { .paw-trail { width: 55px; } .trail-paw { width:15px; height:15px; opacity:.22; } .trail-cat { width:38px; height:38px; } }
+@media (prefers-reduced-motion: reduce) { .trail-cat.walking .leg { animation: none; } }
+body:has(#workspace:target) .paw-trail { display: none; }
+</style>
 </head>
 <body class="isolate bg-[var(--page)] text-[color:var(--ink)] antialiased">
   <div class="paw-trail" aria-hidden="true"></div>
@@ -294,5 +306,42 @@
   <div id="photo-cat" class="photo-viewer" role="region" aria-label="Cat photo full size"><a class="photo-backdrop" href="#hobbies" aria-label="Close photo"></a><figure><a class="photo-close" href="#hobbies" aria-label="Close photo">×</a><img src="images/hobby-cat.webp" alt="Cat photo"></figure></div>
   <div id="photo-chess" class="photo-viewer" role="region" aria-label="Chess photo full size"><a class="photo-backdrop" href="#hobbies" aria-label="Close photo"></a><figure><a class="photo-close" href="#hobbies" aria-label="Close photo">×</a><img src="images/chess.webp" alt="Chess photo"></figure></div>
   <div id="photo-sketch" class="photo-viewer" role="region" aria-label="Sketch photo full size"><a class="photo-backdrop" href="#hobbies" aria-label="Close photo"></a><figure><a class="photo-close" href="#hobbies" aria-label="Close photo">×</a><img src="images/sketch.webp" alt="Sketch photo"></figure></div>
+<script>
+(() => {
+  const trail = document.querySelector('.paw-trail');
+  if (!trail) return;
+  const cat = document.createElement('div');
+  cat.className = 'trail-cat';
+  cat.innerHTML = '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 35C4 36 6 21 11 20" fill="none" stroke="#344a76" stroke-width="5" stroke-linecap="round"/><ellipse cx="32" cy="37" rx="19" ry="13" fill="#7799c6"/><path class="leg" d="M21 45v10" stroke="#344a76" stroke-width="5" stroke-linecap="round"/><path class="leg second" d="M40 45v10" stroke="#344a76" stroke-width="5" stroke-linecap="round"/><path d="M35 26l1-12 8 6 8-5 1 12c4 9-2 15-10 15s-14-6-8-16z" fill="#a5c8ed" stroke="#344a76" stroke-width="2"/><circle cx="41" cy="29" r="1.4" fill="#243b60"/><circle cx="49" cy="29" r="1.4" fill="#243b60"/><path d="M44 33l2 1 2-1" fill="none" stroke="#344a76" stroke-width="1.5" stroke-linecap="round"/></svg>';
+  trail.appendChild(cat);
+  let ticking = false, stopTimer, lastHeight = 0, lastWidth = 0;
+  const xAt = y => (innerWidth < 768 ? 27 : 40) + Math.sin(y / 180) * (innerWidth < 768 ? 12 : 20);
+  function draw() {
+    const height = document.documentElement.scrollHeight;
+    if (height !== lastHeight || innerWidth !== lastWidth) {
+      trail.querySelectorAll('.trail-paw').forEach(p => p.remove());
+      const fragment = document.createDocumentFragment();
+      for (let y = 80, i = 0; y < height; y += 85, i++) {
+        const paw = document.createElement('span');
+        paw.className = 'trail-paw';
+        paw.style.left = (xAt(y) + (i % 2 ? 7 : -7)) + 'px';
+        paw.style.top = y + 'px';
+        fragment.appendChild(paw);
+      }
+      trail.insertBefore(fragment, cat);
+      lastHeight = height; lastWidth = innerWidth;
+    }
+    const y = Math.min(height - 30, scrollY + innerHeight * .58);
+    cat.style.left = xAt(y) + 'px';
+    cat.style.top = y + 'px';
+    ticking = false;
+  }
+  function update() { if (!ticking) { ticking = true; requestAnimationFrame(draw); } }
+  addEventListener('scroll', () => { cat.classList.add('walking'); clearTimeout(stopTimer); stopTimer = setTimeout(() => cat.classList.remove('walking'), 160); update(); }, {passive:true});
+  addEventListener('resize', update, {passive:true});
+  if ('ResizeObserver' in window) new ResizeObserver(update).observe(document.body);
+  draw();
+})();
+</script>
 </body>
 </html>
