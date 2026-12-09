@@ -196,3 +196,29 @@ nav a:hover, nav a:focus-visible { box-shadow: 0 3px 0 #6cb4e8; transform: trans
 .photo-viewer img { display:block; width:auto; max-width:100%; max-height:88vh; object-fit:contain; border-radius:.5rem; }
 .photo-close { position:absolute; top:.5rem; right:.5rem; display:grid; place-items:center; width:2.75rem; height:2.75rem; border-radius:50%; background:#fff; color:#101329; font:2rem/1 sans-serif; text-decoration:none; }
 @media (prefers-reduced-motion: reduce) { nav a, .hobby-open img, .screen-label, summary { transition:none; } }
+
+/* Gentle feedback for clickable controls throughout the portfolio. */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  a:not(.spot):not(.photo-backdrop), button, summary, select {
+    transition: transform .2s ease, box-shadow .2s ease, background-color .2s ease, color .2s ease, filter .2s ease;
+  }
+  a:not(.spot):not(.photo-backdrop):hover, button:hover, summary:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.06);
+  }
+  button:hover, summary:hover, .theme-picker:hover {
+    box-shadow: 0 6px 18px rgb(54 50 200 / .18);
+  }
+  .paper-print { transition: transform .25s ease, box-shadow .25s ease; }
+  .paper-print:hover { transform: rotate(1deg) translateY(-4px); box-shadow: 0 12px 28px rgb(54 50 200 / .3); }
+}
+a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+.paper-print::after {
+  content: "";
+  position: absolute;
+  left: 3.5%; top: 3.5%; width: 93%; aspect-ratio: 1;
+  background: #83ccff; mix-blend-mode: color; opacity: 0;
+  pointer-events: none; transition: opacity .22s ease;
+}
+@media (hover: hover) { .paper-print:hover::after { opacity: .55; } }
+@media (prefers-reduced-motion: reduce) { .paper-print::after { transition: none; } }
