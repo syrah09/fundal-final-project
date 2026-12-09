@@ -107,7 +107,7 @@ body { font-family: "DM Sans", system-ui, sans-serif; }
 }
 
 
-body::before {
+body::before, body::after {
   content: "";
   position: fixed;
   right: 0;
@@ -121,7 +121,17 @@ body::before {
   opacity: .19;
   mask-image: radial-gradient(ellipse at 60% 58%, black 26%, transparent 73%);
 }
-body:has(#workspace:target)::before { display: none; }
+body::after {
+  left: 0;
+  right: auto;
+  bottom: 12vh;
+  width: clamp(10rem, 22vw, 19rem);
+  aspect-ratio: 415 / 739;
+  background-image: url("../images/cat-watermark.webp");
+  opacity: .12;
+}
+body:has(#workspace:target)::before,
+body:has(#workspace:target)::after { display: none; }
 @media (max-width: 47.99rem) {
   body::before {
     top: clamp(14rem, 36vh, 22rem);
@@ -130,7 +140,7 @@ body:has(#workspace:target)::before { display: none; }
   }
 }
 @media print, (forced-colors: active) {
-  body::before { display: none; }
+  body::before, body::after { display: none; }
 }
 
 
@@ -170,3 +180,4 @@ main:has(#workspace:target) { max-width: none; padding: 0; }
 #workspace:target .close-room { display: inline-flex; align-items: center; gap: .4em; }
 #workspace:target :is(.open-room, .desk-background) { display: none; }
 #workspace:target > nav { width: min(100%, 68rem); margin-inline: auto; }
+
