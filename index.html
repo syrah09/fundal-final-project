@@ -13,7 +13,7 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="bg-[var(--page)] text-[color:var(--ink)] antialiased">
+<body class="isolate bg-[var(--page)] text-[color:var(--ink)] antialiased">
   <a href="#main" class="sr-only z-50 rounded-xl bg-[var(--card)] px-4 py-3 font-bold focus:not-sr-only focus:fixed focus:left-3 focus:top-3">Skip to content</a>
   <header class="mx-auto max-w-6xl px-4 pt-4 sm:px-8 sm:pt-6">
     <div class="rounded-[1.65rem] border border-[var(--line)] bg-[var(--card)] px-3 py-2 sm:px-5">
@@ -33,12 +33,19 @@
         <a href="#exhibit" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]">Exhibit</a>
         </nav>
         <div class="ml-auto flex items-center gap-2 lg:ml-1">
-          <label for="theme" class="sr-only">Color theme</label>
-          <select id="theme" class="min-h-10 cursor-pointer rounded-full border border-[var(--line)] bg-[var(--card)] px-2.5 text-sm font-semibold text-[color:var(--ink)]">
-            <option value="system">System theme</option>
-            <option value="light">Light mode</option>
-            <option value="dark">Dark mode</option>
-          </select>
+          <div class="theme-picker relative grid h-12 w-12 shrink-0 place-items-center rounded-full border border-[var(--line)] bg-[var(--card)] text-[color:var(--link)] hover:bg-[var(--wash)]">
+            <label for="theme" class="sr-only">Color theme</label>
+            <svg aria-hidden="true" focusable="false" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <g class="system-glyph"><rect x="2" y="4" width="20" height="13" rx="2.5"/><path d="M12 17v3m-4 0h8"/><path d="M12 7a3.5 3.5 0 0 1 0 7z" fill="currentColor" stroke="none"/><circle cx="12" cy="10.5" r="3.5" stroke-width="1.2"/></g>
+              <g class="light-glyph"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+              <path class="dark-glyph" d="M20.8 14.1A9 9 0 0 1 9.9 3.2a9 9 0 1 0 10.9 10.9Z"/>
+            </svg>
+            <select id="theme" title="Choose color theme" class="absolute inset-0 h-full w-full cursor-pointer opacity-0">
+              <option value="system">System theme</option>
+              <option value="light">Light mode</option>
+              <option value="dark">Dark mode</option>
+            </select>
+          </div>
           <details class="group lg:hidden">
             <summary class="cursor-pointer list-none rounded-full border border-[var(--line)] px-4 py-2 text-sm font-bold marker:content-none hover:bg-[var(--wash)]">
               Menu <span aria-hidden="true" class="ml-1 inline-block group-open:rotate-180">⌄</span>
@@ -124,7 +131,7 @@
     <div class="mt-16 grid items-start gap-12 sm:mt-20 lg:grid-cols-[1.1fr_.9fr] lg:gap-14">
       <section id="video" aria-labelledby="video-title">
         <h2 id="video-title" class="display text-5xl leading-tight">Video introduction</h2>
-        <video controls playsinline preload="metadata" poster="images/intro-poster.webp" width="864" height="576"
+        <video controls playsinline preload="none" poster="images/intro-poster.webp" width="864" height="576"
                aria-label="Syrah introduces herself and three projects" aria-describedby="video-note"
                class="mt-5 w-full rounded-2xl bg-[#0d0b2b]">
           <source src="videos/intro.mp4" type="video/mp4">

@@ -95,10 +95,45 @@ body { font-family: "DM Sans", system-ui, sans-serif; }
 }
 :root:has(#theme option[value="light"]:checked) { color-scheme: light; }
 :root:has(#theme option[value="dark"]:checked) { color-scheme: dark; }
+.theme-picker :is(.light-glyph, .dark-glyph),
+.theme-picker:has(option:checked:not([value="system"])) .system-glyph { display: none; }
+.theme-picker:has(option[value="light"]:checked) .light-glyph,
+.theme-picker:has(option[value="dark"]:checked) .dark-glyph { display: inline; }
+.theme-picker:has(select:focus-visible) {
+  outline: 3px solid var(--link);
+  outline-offset: 3px;
+}
 :focus-visible { outline-color: var(--link); }
 .portrait-board {
   background-color: light-dark(#e4f1ff, #242f4d);
   background-image: radial-gradient(light-dark(#a7c6e2, #506382) 1px, transparent 1px);
+}
+
+/* A soft-edged print in the page margin keeps the desk and photos clear. */
+body::before {
+  content: "";
+  position: fixed;
+  right: 0;
+  bottom: 4vh;
+  z-index: -1;
+  width: clamp(13rem, 35vw, 34rem);
+  aspect-ratio: 1;
+  pointer-events: none;
+  background: #82add0 url("../images/capybara-watermark.webp") center / cover no-repeat;
+  background-blend-mode: luminosity;
+  opacity: .19;
+  mask-image: radial-gradient(ellipse at 60% 58%, black 26%, transparent 73%);
+}
+body:has(#workspace:target)::before { display: none; }
+@media (max-width: 47.99rem) {
+  body::before {
+    top: clamp(14rem, 36vh, 22rem);
+    bottom: auto;
+    width: min(49vw, 16rem);
+  }
+}
+@media print, (forced-colors: active) {
+  body::before { display: none; }
 }
 
 /* These two small photo mats occupy the blank wall above the lamp. */
