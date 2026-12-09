@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="isolate bg-[var(--page)] text-[color:var(--ink)] antialiased">
+  <div class="paw-trail" aria-hidden="true"></div>
   <a href="#main" class="sr-only z-50 rounded-xl bg-[var(--card)] px-4 py-3 font-bold focus:not-sr-only focus:fixed focus:left-3 focus:top-3">Skip to content</a>
   <header class="mx-auto max-w-6xl px-4 pt-4 sm:px-8 sm:pt-6">
     <div class="rounded-[1.65rem] border border-[var(--line)] bg-[var(--card)] px-3 py-2 sm:px-5">
@@ -23,14 +24,14 @@
           <span class="display text-[2rem] italic leading-none">Syrah</span>
         </a>
         <nav aria-label="Portfolio sections" class="hidden items-center text-sm font-semibold lg:flex">
-        <a href="#home" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]">Home</a>
-        <a href="#workspace" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]">Workspace</a>
-        <a href="#video" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]">Video</a>
-        <a href="#about" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]">About</a>
-        <a href="#skills" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]">Skills</a>
-        <a href="#projects" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]">Projects</a>
-        <a href="#contact" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]">Contact</a>
-        <a href="#exhibit" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]">Exhibit</a>
+        <a href="#home" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]"><svg class="link-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5M9 21v-7h6v7"/></svg>Home</a>
+        <a href="#workspace" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]"><svg class="link-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>Workspace</a>
+        <a href="#video" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]"><svg class="link-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg>Video</a>
+        <a href="#about" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]"><svg class="link-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>About</a>
+        <a href="#skills" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]"><svg class="link-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 6 4-4 4 4-4 4zM4 20l9-9m-9 9-2 2m2-2 4 1 11-11-4-4L4 17z"/></svg>Skills</a>
+        <a href="#projects" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]"><svg class="link-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 9h18M8 5V3m8 2V3"/></svg>Projects</a>
+        <a href="#contact" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]"><svg class="link-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>Contact</a>
+        <a href="#exhibit" class="rounded-full px-3 py-2 hover:bg-[var(--wash)] hover:text-[color:var(--link)] focus-visible:bg-[var(--wash)]"><svg class="link-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8" cy="9" r="1.5"/><path d="m4 18 5-5 3 3 3-4 5 6"/></svg>Exhibit</a>
         </nav>
         <div class="ml-auto flex items-center gap-2 lg:ml-1">
           <div class="theme-picker relative grid h-12 w-12 shrink-0 place-items-center rounded-full border border-[var(--line)] bg-[var(--card)] text-[color:var(--link)] hover:bg-[var(--wash)]">
@@ -51,14 +52,14 @@
               Menu <span aria-hidden="true" class="ml-1 inline-block group-open:rotate-180">⌄</span>
             </summary>
             <nav aria-label="Mobile portfolio sections" class="absolute inset-x-4 z-20 mt-3 grid grid-cols-2 gap-1 rounded-2xl border border-[var(--line)] bg-[var(--card)] p-3 text-sm font-semibold shadow-xl sm:inset-x-8">
-              <a href="#home" class="rounded-lg px-3 py-2.5 hover:bg-[var(--wash)] focus-visible:bg-[var(--wash)]">Home</a>
-              <a href="#workspace" class="rounded-lg px-3 py-2.5 hover:bg-[var(--wash)] focus-visible:bg-[var(--wash)]">Workspace</a>
-              <a href="#video" class="rounded-lg px-3 py-2.5 hover:bg-[var(--wash)] focus-visible:bg-[var(--wash)]">Video</a>
-              <a href="#about" class="rounded-lg px-3 py-2.5 hover:bg-[var(--wash)] focus-visible:bg-[var(--wash)]">About</a>
-              <a href="#skills" class="rounded-lg px-3 py-2.5 hover:bg-[var(--wash)] focus-visible:bg-[var(--wash)]">Skills</a>
-              <a href="#projects" class="rounded-lg px-3 py-2.5 hover:bg-[var(--wash)] focus-visible:bg-[var(--wash)]">Projects</a>
-              <a href="#contact" class="rounded-lg px-3 py-2.5 hover:bg-[var(--wash)] focus-visible:bg-[var(--wash)]">Contact</a>
-              <a href="#exhibit" class="rounded-lg px-3 py-2.5 hover:bg-[var(--wash)] focus-visible:bg-[var(--wash)]">Exhibit</a>
+              <a href="#home" class="rounded-lg px-3 py-2.5 hover:bg-[var(--wash)] focus-visible:bg-[var(--wash)]"><svg class="link-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5M9 21v-7h6v7"/></svg>Home</a>
+              <a href="#workspace" class="rounded-lg px-3 py-2.5 hover:bg-[var(--wash)] focus-visible:bg-[var(--wash)]"><svg class="link-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>Workspace</a>
+              <a href="#video" class="rounded-lg px-3 py-2.5 hover:bg-[var(--wash)] focus-visible:bg-[var(--wash)]"><svg class="link-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg>Video</a>
+              <a href="#about" class="rounded-lg px-3 py-2.5 hover:bg-[var(--wash)] focus-visible:bg-[var(--wash)]"><svg class="link-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>About</a>
+              <a href="#skills" class="rounded-lg px-3 py-2.5 hover:bg-[var(--wash)] focus-visible:bg-[var(--wash)]"><svg class="link-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 6 4-4 4 4-4 4zM4 20l9-9m-9 9-2 2m2-2 4 1 11-11-4-4L4 17z"/></svg>Skills</a>
+              <a href="#projects" class="rounded-lg px-3 py-2.5 hover:bg-[var(--wash)] focus-visible:bg-[var(--wash)]"><svg class="link-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 9h18M8 5V3m8 2V3"/></svg>Projects</a>
+              <a href="#contact" class="rounded-lg px-3 py-2.5 hover:bg-[var(--wash)] focus-visible:bg-[var(--wash)]"><svg class="link-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>Contact</a>
+              <a href="#exhibit" class="rounded-lg px-3 py-2.5 hover:bg-[var(--wash)] focus-visible:bg-[var(--wash)]"><svg class="link-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8" cy="9" r="1.5"/><path d="m4 18 5-5 3 3 3-4 5 6"/></svg>Exhibit</a>
             </nav>
           </details>
         </div>
@@ -250,10 +251,10 @@
         <p class="mt-3 leading-7 text-[#d5ebff]">So, are you curious like a cat? Let's learn and work together.</p>
       </div>
         <div class="flex flex-wrap gap-3">
-      <a href="https://www.linkedin.com/in/syrah-fundal-848396309/" class="rounded-full bg-[#b3e0ff] px-5 py-3 font-bold text-[#101329] hover:bg-white">LinkedIn <span aria-hidden="true">↗</span></a>
-      <a href="https://www.facebook.com/Syrah Celorico Fundal" target="_blank" rel="noopener noreferrer" class="rounded-full bg-[#b3e0ff] px-5 py-3 font-bold text-[#101329] hover:bg-white">Facebook <span aria-hidden="true">↗</span></a>
-      <a href="mailto:syrahfundal123@gmail.com" class="rounded-full bg-[#b3e0ff] px-5 py-3 font-bold text-[#101329] hover:bg-white">Email <span aria-hidden="true">↗</span></a>
-      <a href="tel:+639615566414" class="rounded-full bg-[#b3e0ff] px-5 py-3 font-bold text-[#101329] hover:bg-white">0961 556 6414 <span aria-hidden="true">↗</span></a>
+      <a href="https://www.linkedin.com/in/syrah-fundal-848396309/" class="rounded-full bg-[#b3e0ff] px-5 py-3 font-bold text-[#101329] hover:bg-white"><svg class="link-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7m0-10v.1m4 9.9v-7m0 3a3 3 0 0 1 6 0v4"/></svg>LinkedIn <span aria-hidden="true">↗</span></a>
+      <a href="https://www.facebook.com/Syrah Celorico Fundal" target="_blank" rel="noopener noreferrer" class="rounded-full bg-[#b3e0ff] px-5 py-3 font-bold text-[#101329] hover:bg-white"><svg class="link-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 21v-8h3l.5-4H14V7c0-1 .4-2 2-2h2V2h-3c-3 0-5 2-5 5v2H7v4h3v8"/></svg>Facebook <span aria-hidden="true">↗</span></a>
+      <a href="mailto:syrahfundal123@gmail.com" class="rounded-full bg-[#b3e0ff] px-5 py-3 font-bold text-[#101329] hover:bg-white"><svg class="link-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>Email <span aria-hidden="true">↗</span></a>
+      <a href="tel:+639615566414" class="rounded-full bg-[#b3e0ff] px-5 py-3 font-bold text-[#101329] hover:bg-white"><svg class="link-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h4l1 5-2 2a15 15 0 0 0 5 5l2-2 5 1v4a3 3 0 0 1-3 3C10 20 4 14 3 6a3 3 0 0 1 3-3z"/></svg>0961 556 6414 <span aria-hidden="true">↗</span></a>
     </div>
     </section>
 

@@ -245,3 +245,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visib
   .portrait-board, #skills dl > div, #projects article, #hobbies figure, #exhibit figure { transition: none; }
   :is(#skills dl > div, #projects article, #hobbies figure, #exhibit figure):hover { transform: none; }
 }
+
+/* Icons and a subtle trail of paws down the page. */
+.link-icon { display:inline-block; width:1em; height:1em; vertical-align:-.12em; margin-right:.35em; flex:none; }
+body { position:relative; }
+.paw-trail { position:absolute; inset:0 0 0 auto; width:27px; z-index:1; pointer-events:none; opacity:.18; background: url("../images/paw.svg") center 2rem / 21px 110px repeat-y; }
+@media (min-width: 768px) { .paw-trail { width:36px; background-size:26px 130px; opacity:.25; } }
+@media print, (forced-colors: active) { .paw-trail { display:none; } }
