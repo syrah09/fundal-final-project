@@ -213,12 +213,35 @@ nav a:hover, nav a:focus-visible { box-shadow: 0 3px 0 #6cb4e8; transform: trans
   .paper-print:hover { transform: rotate(1deg) translateY(-4px); box-shadow: 0 12px 28px rgb(54 50 200 / .3); }
 }
 a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
-.paper-print::after {
-  content: "";
-  position: absolute;
-  left: 3.5%; top: 3.5%; width: 93%; aspect-ratio: 1;
-  background: #83ccff; mix-blend-mode: color; opacity: 0;
-  pointer-events: none; transition: opacity .22s ease;
+
+/* Light blue glow behind the portrait; the photograph stays untouched. */
+.portrait-board { transition: background-color .22s ease, box-shadow .22s ease, transform .22s ease; }
+@media (hover: hover) {
+  .relative:has(> .paper-print:hover) > .portrait-board {
+    background-color: #b3e0ff;
+    box-shadow: 0 0 0 10px rgb(179 224 255 / .35), 0 0 45px rgb(108 180 232 / .5);
+    transform: scale(1.035);
+  }
 }
-@media (hover: hover) { .paper-print:hover::after { opacity: .55; } }
-@media (prefers-reduced-motion: reduce) { .paper-print::after { transition: none; } }
+/* Shared blue hover feedback for controls, cards and labels. */
+@media (hover: hover) {
+  :is(button, summary, .theme-picker, main a:not(.spot):not(.photo-backdrop):not(.hobby-open):not(.desk-background)):hover {
+    box-shadow: 0 3px 0 #6cb4e8, 0 7px 16px rgb(108 180 232 / .22);
+  }
+  :is(#skills dl > div, #projects article, #hobbies figure, #exhibit figure) {
+    transition: background-color .2s ease, box-shadow .2s ease, transform .2s ease;
+  }
+  :is(#skills dl > div, #projects article, #hobbies figure, #exhibit figure):hover {
+    background-color: var(--wash);
+    box-shadow: 0 3px 0 #6cb4e8, 0 8px 20px rgb(108 180 232 / .2);
+    transform: translateY(-3px);
+  }
+  :is(#skills dt, #projects h3, #hobbies figcaption, #exhibit figcaption):hover {
+    color: var(--link);
+    text-shadow: 0 0 14px rgb(108 180 232 / .35);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .portrait-board, #skills dl > div, #projects article, #hobbies figure, #exhibit figure { transition: none; }
+  :is(#skills dl > div, #projects article, #hobbies figure, #exhibit figure):hover { transform: none; }
+}
