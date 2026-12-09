@@ -252,3 +252,7 @@ body { position:relative; }
 .paw-trail { position:absolute; inset:0 0 0 auto; width:27px; z-index:1; pointer-events:none; opacity:.18; background: url("../images/paw.svg") center 2rem / 21px 110px repeat-y; }
 @media (min-width: 768px) { .paw-trail { width:36px; background-size:26px 130px; opacity:.25; } }
 @media print, (forced-colors: active) { .paw-trail { display:none; } }
+
+/* Curving paw prints lead down the page. */
+.paw-trail { width: 72px; background: url("../images/paw-trail.svg") right top / 72px 300px repeat-y; opacity: .20; }
+@media (max-width: 767px) { .paw-trail { width: 48px; background-size: 48px 200px; opacity:.15; } }
